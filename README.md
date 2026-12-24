@@ -1,7 +1,7 @@
 # Calendar Lab
 
 **A schedule companion for LATAM Airlines Brasil Captains, on iPhone.**
-Calendar Lab turns the iFlightNeo roster into a clean, enriched calendar with duty limits, Home and Airport Standby rules, Red Eye rules and rest alerts. Everything is processed on the device: no servers, no account, no ads, no tracking.
+Calendar Lab reads the iFlightNeo roster from the iPhone calendar and writes a clear version to a separate calendar, with duty limits, standby, Red Eye and rest alerts, plus crew, hotel, AQD reports, holidays, ANAC licences and pay read from OCVT. The roster is processed on the device: no Calendar Lab server, no account, no ads, no tracking.
 
 > This repository hosts the app's **public website and legal documents** only. The app's source code is private.
 
