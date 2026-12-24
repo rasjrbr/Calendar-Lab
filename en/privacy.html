@@ -24,9 +24,9 @@
 
   <main class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective October 25, 2026 · Last updated November 26, 2026</p>
+    <p class="meta">Effective October 25, 2026 · Last updated December 24, 2026 (App version 1.0.0)</p>
 
-    <p class="card"><strong>Summary:</strong> Calendar Lab has no servers and does not receive your data. Everything the app stores stays on your iPhone, except what <em>you</em> choose to send: the optional iCloud Keychain backup (Apple), the ANAC licence lookup, the company portals you open inside the app, and the optional Wader logbook sync. There is no account, no advertising, no tracking, no usage analytics and no sale of data.</p>
+    <p class="card"><strong>Summary:</strong> Calendar Lab has no servers and does not receive your data. What the app stores stays on your iPhone, except what goes directly to a service you use: the optional iCloud Keychain backup and Apple Maps (Apple), the ANAC licence lookup, the company portals, the optional Wader logbook sync, and the apps you open from Calendar Lab. There is no Calendar Lab account, no advertising, no tracking, no usage analytics and no sale of data.</p>
 
     <h2>1. Who we are</h2>
     <p>This policy describes how the <strong>Calendar Lab</strong> app (the “App”) processes personal data under Brazil's General Data Protection Law (Law No. 13,709/2018, “LGPD”).</p>
@@ -42,13 +42,17 @@
     <table>
       <thead><tr><th>Data</th><th>Purpose</th><th>Where it is kept</th></tr></thead>
       <tbody>
-        <tr><td><strong>Crew profile</strong>: name, nickname, employee number (BP), ANAC code, CPF, date of birth, date of joining, corporate and personal email, company, fleet, base and roles</td><td>Apply the right rules to your roster, fill in portal forms and validate your licence with ANAC</td><td>On the iPhone. Optionally, in your iCloud Keychain (section 4)</td></tr>
+        <tr><td><strong>Crew profile</strong>: name, nickname, employee number (BP), ANAC code, CPF, date of birth, date of joining, corporate and personal email, company, fleet, base, roles and, if you enter them, your home or crash pad address and how you commute</td><td>Apply the right rules to your roster, fill in portal forms, validate your licence with ANAC and estimate the trip to the airport</td><td>On the iPhone. Optionally, in your iCloud Keychain (section 4)</td></tr>
         <tr><td><strong>Roster</strong>: events in the iFlightNeo calendar</td><td>Generate the Calendar-Lab calendar with rules, limits and alerts</td><td>In the iOS Calendar app. The source calendar is only read, never changed</td></tr>
         <tr><td><strong>Other crew members' data</strong>: names, roles and flight information from the roster and the company portals</td><td>Show each leg's crew and who joins or leaves</td><td>On the iPhone only</td></tr>
-        <tr><td><strong>Sleep (Apple Health)</strong>: read-only sleep analysis</td><td>Estimate fatigue and rest against the roster</td><td>Read from the Health app and used on the device. The App writes nothing to Health</td></tr>
+        <tr><td><strong>Sleep and tiredness</strong>: read-only sleep analysis from Apple Health, plus the sleep times and tiredness ratings you enter</td><td>Estimate fatigue and rest against the roster</td><td>On the iPhone. The App writes nothing to Health. It goes to CrewAlert only if you export it (section 4)</td></tr>
         <tr><td><strong>Profile photo</strong>: camera or photo library</td><td>Show on your profile</td><td>On the iPhone only</td></tr>
-        <tr><td><strong>Safety reports (MOR/ASR)</strong> and voice dictation</td><td>Draft reports and fill in the safety portal's form. The App never submits a report on its own</td><td>On the iPhone (section 4)</td></tr>
-        <tr><td><strong>Portal sessions</strong>: cookies and session credentials of the sites you open in the App's browser</td><td>Keep you signed in and fetch crew, hotel and aircraft registration data</td><td>In the App's browser storage, on the iPhone</td></tr>
+        <tr><td><strong>Safety reports</strong> (MOR, ASR, BWS, DGD and FTG), attachments and voice dictation</td><td>Write reports and fill in the AQD safety portal's form. The App never submits a report on its own</td><td>On the iPhone, including the “Safety Reports” folder in the Files app</td></tr>
+        <tr><td><strong>AQD history</strong>: your past reports and the feedback you received, read from the AQD portal when you are signed in</td><td>Show your reports and feedback in the App</td><td>On the iPhone only</td></tr>
+        <tr><td><strong>Pay history</strong>: monthly pay and weekly per diems, read from the company's OCVT portal when you tap to update</td><td>Show your pay by month and week, and keep months the portal no longer shows</td><td>On the iPhone only</td></tr>
+        <tr><td><strong>Holiday request</strong>: your profile, points and requests in the company's holiday portal. Other crew members' names are discarded</td><td>Show your request and your estimated place in line</td><td>On the iPhone only</td></tr>
+        <tr><td><strong>Layover data</strong>: hotel, transport times and phone numbers</td><td>Show your layover, and let you call or message the transport company</td><td>On the iPhone and in the Calendar-Lab calendar</td></tr>
+        <tr><td><strong>Portal sessions</strong>: cookies and session credentials of the sites you sign in to inside the App</td><td>Keep you signed in and fetch crew, hotel, aircraft registration, pay, holiday and report data</td><td>In the App's browser storage, on the iPhone. The AQD session is also kept in this iPhone's Keychain, not in iCloud. The App does not store your portal passwords</td></tr>
         <tr><td><strong>Sync history</strong>: copies of the processed roster and manually entered rest periods</td><td>Show what changed between syncs and complete rest data</td><td>On the iPhone only. The oldest history copies are deleted automatically</td></tr>
         <tr><td><strong>Preferences and settings</strong></td><td>Running the App</td><td>On the iPhone. Parts of the profile may go into the optional backup</td></tr>
       </tbody>
@@ -57,39 +61,44 @@
     <p>Face ID and Touch ID are handled by iOS: the App only receives an “authorized” or “not authorized” answer and never has access to your biometric data. Notifications are local and generated on the device. The App checks whether an Apple Watch is paired only to suggest the best source of sleep data.</p>
 
     <h2>4. When data leaves your iPhone</h2>
-    <p>Data leaves the device only in the cases below, always through an action or choice of yours, and goes directly to the service named. It never passes through the developer.</p>
+    <p>Data leaves the device only in the cases below, and goes directly to the service named. It never passes through the developer. Most of them need a tap from you. Those that can happen without one say so.</p>
     <ul>
-      <li><strong>iCloud Keychain backup (optional):</strong> if turned on, the crew profile fields (section 3) are stored in the iCloud Keychain of your Apple Account, with Apple's protection and encryption. It does not include your roster, health data, photos or reports.</li>
+      <li><strong>iCloud Keychain backup (optional):</strong> if turned on, the crew profile fields (section 3), including your home and crash pad addresses, are stored in the iCloud Keychain of your Apple Account, with Apple's protection and encryption, and updated when you change them. It does not include your roster, health data, photos, pay or reports.</li>
+      <li><strong>iPhone backup:</strong> if you back up your iPhone with iCloud or a computer, iOS includes the App's data in that backup, as it does for other apps. You control this in the iOS Settings.</li>
       <li><strong>ANAC lookup:</strong> when you enter your ANAC code during setup or in your profile, the App automatically checks ANAC's public licence lookup site (consultadelicencas.anac.gov.br) to validate your licence, sending your ANAC code, date of birth and CPF. If you do not want this lookup, leave the ANAC code blank.</li>
-      <li><strong>Company and third-party portals:</strong> when you open portals in the App's browser (for example, Pilot Portal, iFlightNeo, API Crew Care, Jeppesen, the vacation portal, AQD, MyIDTravel and Passe Livre), you communicate directly with those sites. The App may autofill your corporate email, employee number (BP) and CPF into their sign-in forms. Processing by those sites follows their own operators' policies.</li>
+      <li><strong>Company and third-party portals:</strong> when you open portals in the App's browser (for example, Pilot Portal, iFlightNeo, API Crew Care, Jeppesen, the holiday portal, OCVT, AQD, company Google Forms, MyIDTravel and Passe Livre), you communicate directly with those sites. The App may autofill your corporate email, employee number (BP) and CPF into their sign-in forms. When you ask for an update, the App also reads your crew, hotel, pay and report data from them without showing the page. Processing by those sites follows their own operators' policies.</li>
+      <li><strong>Holiday portal:</strong> if your BP and CPF are in your profile, opening Statistics makes the App sign in to the company's holiday portal (www1.libraconsultores.com.br) with them, without another tap, to read your request. The App only reads: it never sends, changes or cancels a request. If you do not want this, leave the CPF blank.</li>
+      <li><strong>Reports and forms:</strong> the App fills in the AQD form with your report, and the crew scheduling CAF form with your name, BP, date and flight. You check them and send them yourself in the portal.</li>
+      <li><strong>Apple Maps:</strong> address and hotel searches send the text you type to Apple. To estimate drive times, the App sends Apple the coordinates of your saved home address or of the hotel, those of the airport and the planned time. These estimates update without a tap while you use the App. The App does not ask for your iPhone's location. To avoid the home estimate, leave the address blank.</li>
       <li><strong>Voice dictation:</strong> speech recognition runs on the device whenever iOS offers it for your language. When it does not, the audio is processed by Apple's speech recognition service.</li>
-      <li><strong>Other apps:</strong> when you tap export to LogTen Pro, the App opens that app and hands it the flight data (date, route, times, aircraft registration and type). Shortcuts can also open the LATAM crew app or start a phone call to crew scheduling. Each app follows its own privacy policy.</li>
-      <li><strong>Wader logbook (optional):</strong> if you turn on the Wader integration and enter your Wader API key, tapping the Wader button on a flight day sends that day's planned flights directly to Wader (logbook.waderaviation.com): date, flight number, departure and arrival airports, scheduled times and aircraft registration. Nothing is sent until you tap the button. Your API key is stored in the iCloud Keychain of your Apple Account so it syncs to your other devices; remove it at any time with “Remove” in the App's Logbook Integration settings. Data sent to Wader follows Wader's own privacy policy.</li>
+      <li><strong>Other apps:</strong> when you tap export to LogTen Pro, the App opens that app and hands it the flight data (date, route, times, aircraft registration and type). When you export a month to CrewAlert, the App hands it your duties, sleep times and tiredness ratings for that month. When you contact hotel transport, the App opens a phone call, or WhatsApp with a ready message containing your name, flight number, hotel, airport and time; nothing goes until you send it. Shortcuts can also open the LATAM crew app or call crew scheduling. Each app follows its own privacy policy.</li>
+      <li><strong>Wader logbook (optional):</strong> if you turn on the Wader integration and enter your Wader API key, tapping the Wader button on a flight day sends that day's planned flights directly to Wader (logbook.waderaviation.com): date, flight number, departure and arrival airports, scheduled times and aircraft registration. There is also an automatic option, off until you turn it on: the App then sends the same data by itself, from about 90 minutes before the day's first flight. Turn it off at any time in the App's Logbook Integration settings. Your API key is stored in the iCloud Keychain of your Apple Account so it syncs to your other devices; remove it with “Remove” in the same settings. Data sent to Wader follows Wader's own privacy policy.</li>
       <li><strong>iOS Calendar:</strong> the Calendar-Lab calendar is an ordinary iOS calendar. If your calendar account (for example, iCloud) is synced, those events follow that sync, according to your settings.</li>
     </ul>
 
     <h2>5. Legal bases (LGPD, Articles 7 and 11)</h2>
     <ul>
-      <li><strong>Performing the service you request</strong> (Art. 7, V): using your profile and roster to generate the calendar and apply the rules, and validating your licence with ANAC when you enter your ANAC code.</li>
-      <li><strong>Consent</strong> (Art. 7, I): iCloud backup, profile photo, dictation and the Wader logbook sync, all optional and started by you.</li>
-      <li><strong>Specific consent for sensitive health data</strong> (Art. 11, I): reading sleep data, which you authorize on the iOS permission screen and can revoke at any time in Settings › Health.</li>
+      <li><strong>Performing the service you request</strong> (Art. 7, V): using your profile and roster to generate the calendar and apply the rules, validating your licence with ANAC when you enter your ANAC code, reading your pay, holiday request and reports from the company portals, and estimating drive times.</li>
+      <li><strong>Consent</strong> (Art. 7, I): iCloud backup, profile photo, dictation, and the Wader logbook sync, including automatic sending. All are optional and turned on by you.</li>
+      <li><strong>Specific consent for sensitive health data</strong> (Art. 11, I): reading sleep data, which you authorize on the iOS permission screen and can revoke at any time in Settings › Health, and exporting it to CrewAlert when you choose to.</li>
       <li><strong>Legitimate interest</strong> (Art. 7, IX): showing, on your device only, the data of other crew members that already appears in your roster and the company portals, to help organize your work.</li>
     </ul>
 
     <h2>6. International transfer</h2>
-    <p>Apple's servers, used by the iCloud Keychain backup and, where applicable, by speech recognition, may be outside Brazil. This transfer happens only if you turn those features on (LGPD, Art. 33, VIII) and follows Apple's safeguards. Wader's servers may also be outside Brazil; flights reach them only when you tap the Wader button (LGPD, Art. 33, VIII).</p>
+    <p>Apple's servers, used by the iCloud Keychain backup, Apple Maps and, where applicable, speech recognition, may be outside Brazil. So may Wader's servers, which receive flights only when you tap the Wader button or turn on automatic sending, and the servers of the portals and apps you use. These transfers happen only when you use those features (LGPD, Art. 33, VIII) and follow each provider's safeguards.</p>
 
     <h2>7. Sharing</h2>
-    <p>The developer does not sell, rent or share your data, because the developer does not receive it. Health data is never used for advertising and never sent to iCloud by the App.</p>
+    <p>The developer does not sell, rent or share your data, because the developer does not receive it. Health data is never used for advertising, and the App never puts it in the iCloud Keychain backup. The App hands your sleep data to another app only when you export it to CrewAlert.</p>
 
     <h2>8. Retention and deletion</h2>
     <ul>
       <li><strong>iCloud backup:</strong> delete it in the App's Settings › Security &amp; Privacy › iCloud Backup › “Delete iCloud Backup”. “Full App Reset” does not remove this backup.</li>
-      <li><strong>Profile and settings:</strong> the App's Settings › Reset or Fix App › “Full App Reset” erases the profile and settings stored on the device.</li>
-      <li><strong>All local data:</strong> delete the App from your iPhone. This also removes portal sessions, sync history and the profile photo.</li>
+      <li><strong>Full App Reset:</strong> the App's Settings › Reset or Fix App › “Full App Reset” deletes everything the App saved on the iPhone: profile, settings, history, safety reports, portal sessions and the files in the App's own folders in the Files app. If you have pay history, the App asks whether to keep it. Your calendars, the iCloud backup and the Wader key stay. Versions before 1.0.0 left some files behind; to remove them, update and reset again, or delete the App.</li>
+      <li><strong>Pay history:</strong> it stays on the iPhone until you delete it with the reset above or delete the App. The OCVT portal removes old months, so they may not be available to download again.</li>
+      <li><strong>Deleting the App:</strong> removes its files, sync history and profile photo from the iPhone. iOS can keep Keychain items after an app is deleted, so first run “Full App Reset” to remove the saved AQD session, and delete the iCloud backup and the Wader key if you do not want them.</li>
       <li><strong>Calendar-Lab calendar:</strong> its events remain in the Calendar app until you delete the calendar in iOS.</li>
-      <li><strong>Data in the portals:</strong> what the portals themselves keep follows each operator's rules.</li>
-      <li><strong>Flights sent to Wader:</strong> delete them in Wader. Removing the API key in the App stops further syncs but does not delete flights already in your Wader logbook.</li>
+      <li><strong>Data in the portals and other apps:</strong> what the portals, CrewAlert, LogTen Pro and WhatsApp keep follows each operator's rules.</li>
+      <li><strong>Flights sent to Wader:</strong> delete them in Wader. Removing the API key in the App stops further sending but does not delete flights already in your Wader logbook.</li>
     </ul>
 
     <h2>9. Your rights (LGPD, Art. 18)</h2>
